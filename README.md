@@ -56,26 +56,6 @@ The firmware operates non-blockingly in `loop()`, serving HTTP requests and pars
 
 ---
 
-## Setup & Flashing (Arduino IDE)
-
-1. **Prepare the Sketch:**
-   Create a new sketch in Arduino IDE (e.g., `PotholeRover.ino`), paste the firmware code, and remove any `#line` directives or auto-generated prototypes if using a recovered `.cpp` file.
-2. **Install Board Support:**
-   In **Tools → Board → Boards Manager**, install **esp32** by Espressif Systems and select your board (e.g., **ESP32S3 Dev Module**).
-3. **Install Required Libraries:**
-   In **Sketch → Include Library → Manage Libraries**, install:
-   * `TinyGPSPlus` (Mikal Hart)
-   * `Adafruit MPU6050`
-   * `Adafruit Unified Sensor`
-   * `Adafruit VL53L0X`
-4. **Upload & Verify:**
-   Flash the board and open the Serial Monitor at `115200` baud. You should see:
-   ```text
-   AP Started. Connect to PotholeRover -> http://192.168.4.1
-   ```
-
----
-
 ## Usage & Web Dashboard
 
 1. Power on the rover on a flat surface so startup calibration establishes an accurate baseline.
